@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "opralvisuals",
+  "version": "${version}",
+  "name": "OpralVisuals",
+  "description": "A client-side visual mod foundation.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "opral.visuals.OpralVisuals"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
